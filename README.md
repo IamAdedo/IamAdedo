@@ -65,6 +65,10 @@ IamAdedo/IamAdedo is a ✨ special ✨ repository because its `README.md` (this 
 
 </div>
 
+<p align="left">
+  <img src="https://api.boot.dev/v1/users/public/5585b1c7-889a-4150-86f2-d2e33a95405c/thumbnail" >
+</p>
+
 🎨 **Digital Artisan/Sorcerer** blending design magic with code sorcery by conjuring pixels into purpose.
 
 💻 **Full-Stack Explorer** crafting immersive digital experiences with a side of AI wizardry. 
