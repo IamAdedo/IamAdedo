@@ -254,7 +254,7 @@ pie
 
 ```
 
-<p align="left">
+<p align="center">
   <img src="https://api.boot.dev/v1/users/public/5585b1c7-889a-4150-86f2-d2e33a95405c/thumbnail" >
 </p>
 
