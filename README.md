@@ -1,7 +1,7 @@
 ﻿<!-- Banner / hero -->
 <div align="center">
 
-[![Portfolio preview](homepage-desktop.png)](https://ibrahimadedo.netlify.app)
+[![Portfolio preview](/files/homepage-desktop.png)](https://ibrahimadedo.netlify.app)
 
 ![Typing intro](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3200&pause=900&color=FF7F11&center=true&vCenter=true&width=760&height=52&lines=Adedo%2C+Ibrahim+Shuaib+%E2%80%A2+IamAdedo+%E2%80%A2+dLazyHNTR;Full-Stack+AI+Engineer+%26+Physiologist)
 
